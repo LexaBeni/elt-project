@@ -45,7 +45,7 @@ CREATE TABLE IF NOT EXISTS bronze.orders(
 CREATE TABLE IF NOT EXISTS bronze.products(
     product_id TEXT,
     product_category_name TEXT,
-    product_name_lenght TEXT,
+    product_name_length TEXT,
     product_description_lenght TEXT,
     product_photos_qty TEXT,
     product_weight_g TEXT,
