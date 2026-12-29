@@ -14,5 +14,7 @@ dbt_packages/
 logs/
 .venv/
 venv/
+.env
 profiles.yml
 .DS_Store
+.user.yml
