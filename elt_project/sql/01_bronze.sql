@@ -46,7 +46,7 @@ CREATE TABLE IF NOT EXISTS bronze.products(
     product_id TEXT,
     product_category_name TEXT,
     product_name_length TEXT,
-    product_description_lenght TEXT,
+    product_description_length TEXT,
     product_photos_qty TEXT,
     product_weight_g TEXT,
     product_length_cm TEXT,
@@ -132,7 +132,7 @@ TRUNCATE
 
 \COPY bronze.orders (order_id, customer_id, order_status, order_purchase_timestamp, order_approved_at, order_delivered_carrier_date, order_delivered_customer_date, order_estimated_delivery_date) FROM 'data/raw/orders.csv' WITH (FORMAT CSV, HEADER TRUE, DELIMITER ',');
 
-\COPY bronze.products (product_id, product_category_name, product_name_lenght, product_description_lenght, product_photos_qty, product_weight_g, product_length_cm, product_height_cm, product_width_cm) FROM 'data/raw/products.csv' WITH (FORMAT CSV, HEADER TRUE, DELIMITER ',');
+\COPY bronze.products (product_id, product_category_name, product_name_length, product_description_length, product_photos_qty, product_weight_g, product_length_cm, product_height_cm, product_width_cm) FROM 'data/raw/products.csv' WITH (FORMAT CSV, HEADER TRUE, DELIMITER ',');
 
 \COPY bronze.sellers (seller_id, seller_zip_code_prefix, seller_city, seller_state) FROM 'data/raw/sellers.csv' WITH (FORMAT CSV, HEADER TRUE, DELIMITER ',');
 
