@@ -1,5 +1,5 @@
 SELECT
-        TRIM(order_id)::VARCHAR(32) AS order_id,
+        TRIM(order_id)::TEXT AS order_id,
         TRIM(payment_sequential)::INT AS payment_sequential,
         TRIM(payment_type)::VARCHAR(45) AS payment_type,
         TRIM(payment_installments)::INT AS payment_installments,
