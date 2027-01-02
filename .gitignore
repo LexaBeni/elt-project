@@ -18,3 +18,5 @@ venv/
 profiles.yml
 .DS_Store
 .user.yml
+*mwb
+*bak
